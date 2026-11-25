@@ -1,5 +1,3 @@
-# Connecting your storage
-
 Click **New connection** at the bottom of the sidebar (or use the ⌘K / Ctrl+K command palette), pick
 a kind, fill in the form, then **Test connection** and **Save**. Test connection really connects
 and opens the start folder, so any error it shows is the real problem.

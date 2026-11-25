@@ -1,5 +1,3 @@
-# What works where
-
 Browsing, uploading, downloading, deleting, copying between connections, previews, archives, search by name, folder sync, mirror and copy jobs work with **every** connection. The rest depends on what the service can do.
 
 | Feature | S3 and Kybl Storage | Azure Blob | Google Cloud Storage | Google Drive | OneDrive | Dropbox | WebDAV | SFTP | FTP / FTPS | This computer |

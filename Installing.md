@@ -1,5 +1,3 @@
-# Installing
-
 Download the build for your system from the [latest release](https://github.com/erikkubica/kybl/releases/latest).
 Kybl then updates itself from GitHub Releases (see [[FAQ]]).
 

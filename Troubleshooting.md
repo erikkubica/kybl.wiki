@@ -1,5 +1,3 @@
-# Troubleshooting
-
 When something fails, Kybl says why in plain words and usually offers the fix right there, often
 with **Try again**. The common ones:
 

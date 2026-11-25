@@ -1,5 +1,3 @@
-# Keyboard shortcuts
-
 On Windows and Linux, ⌘ is **Ctrl** and ⌥ is **Alt**. Kybl lists these for your system in
 **Settings → Keyboard shortcuts**, and menus show each item's shortcut.
 

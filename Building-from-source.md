@@ -1,5 +1,3 @@
-# Building from source
-
 Kybl is [Tauri 2](https://tauri.app) with a React frontend (`src/`) and a Rust backend
 (`src-tauri/src/`). You need **Rust** (stable), **Node** (LTS) and **pnpm**. On Linux, also the
 WebKitGTK build dependencies listed in `.github/workflows/ci.yml`.

@@ -1,5 +1,3 @@
-# FAQ
-
 ### Is Kybl free?
 Yes. The app is free and open source under the [MIT License](https://github.com/erikkubica/kybl/blob/main/LICENSE).
 Kybl Storage (optional) has a free 10 GB tier.
